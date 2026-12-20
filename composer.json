@@ -11,19 +11,22 @@
             "role": "lead"
         }
     ],
-    "time": "2026-03-07",
+    "time": "2026-12-19",
     "repositories": [],
     "require": {
-        "horde/horde-installer-plugin": "dev-FRAMEWORK_6_0 || ^3 || ^2",
-        "php": "^7",
-        "horde/horde": "^6 || dev-FRAMEWORK_6_0",
-        "horde/core": "^3 || dev-FRAMEWORK_6_0"
+        "horde/horde-installer-plugin": "^3 || ^2",
+        "php": "^8",
+        "horde/horde": "^6",
+        "horde/core": "^3"
     },
     "require-dev": {},
     "suggest": {},
     "autoload": {
-        "psr-0": {
-            "Sam": "lib/"
+        "classmap": [
+            "lib/"
+        ],
+        "psr-4": {
+            "Horde\\Sam\\": "src/"
         }
     },
     "autoload-dev": {},
@@ -34,7 +37,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-FRAMEWORK_6_0": "1.x-dev"
+            "dev-FRAMEWORK_6_1": "1.x-dev"
         }
     }
 }
